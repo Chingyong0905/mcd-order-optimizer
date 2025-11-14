@@ -2,7 +2,7 @@
 
 本專案透過 Flask + PuLP + MySQL 進行麥當勞套餐組合最佳化，並使用 Vite
 前端提供互動介面。
-
+![demo](images/demo.png)
 ---
 
 ## 1. 專案結構
